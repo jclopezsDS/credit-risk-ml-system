@@ -38,6 +38,9 @@ var/
 venv/
 ENV/
 
+# uv
+uv.lock
+
 # Jupyter Notebook
 .ipynb_checkpoints
 

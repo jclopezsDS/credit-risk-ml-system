@@ -111,13 +111,31 @@ This project uses the [Home Credit Default Risk dataset](https://www.kaggle.com/
 
 ### Installation
 
+**Option 1: Using pip** (Recommended for most users)
 ```bash
 # Clone repository
 git clone https://github.com/jclopezsDS/credit-risk-ml-system.git
 cd credit-risk-ml-system
 
-# Install Python dependencies
-pip install -e .
+# Create virtual environment
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+**Option 2: Using uv** (Faster, modern package manager)
+```bash
+# Install uv if not already installed
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Clone and setup
+git clone https://github.com/jclopezsDS/credit-risk-ml-system.git
+cd credit-risk-ml-system
+
+# Install dependencies
+uv pip install -e .
 ```
 
 ### Run Pipeline
