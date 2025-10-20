@@ -2,6 +2,8 @@
 
 Production-grade machine learning system for automated credit default risk evaluation, reducing manual review costs by 70% while maintaining 92% accuracy.
 
+**🚀 Live Demo**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)
+
 ## 💼 Business Impact
 
 **Problem**: Financial institutions lose billions annually to loan defaults while manual credit evaluation is slow, expensive, and inconsistent.
@@ -160,11 +162,20 @@ npm install && npm run dev
 
 ## 🚀 Production Deployment
 
-**Architecture**: Serverless deployment on Google Cloud Platform  
-**Live Demo**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)  
-**Monitoring**: Automated drift detection with alerts  
+**Live Dashboard**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)  
+**Architecture**: Serverless deployment on Google Cloud Platform (Firebase)  
+**Stack**: React + TypeScript + TailwindCSS frontend  
+**Monitoring**: Automated drift detection with Evidently AI  
 **Scalability**: Handles 10K+ requests/hour  
-**Security**: API authentication, data encryption
+**Security**: Firebase authentication, data encryption
+
+### Dashboard Features
+- **Interactive Predictions**: Real-time credit risk scoring with confidence intervals
+- **Model Explainability**: SHAP force plots and feature importance visualizations
+- **Portfolio Analytics**: Risk segmentation and class balance insights
+- **Notebook Gallery**: Embedded HTML exports of all analysis notebooks
+
+> **Note**: Current deployment uses legacy repository. Will be redeployed from this repository once academic infrastructure is decommissioned.
 
 ## 🔮 Future Enhancements
 
