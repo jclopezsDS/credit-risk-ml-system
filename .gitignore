@@ -1,0 +1,72 @@
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files
+data/
+data_cleaned/
+data_optimized/
+data_engineered/
+data_imputed_advanced/
+data_unsupervised/
+data_selected_features_01/
+data_selected_features_02/
+*.pkl
+*.csv
+*.parquet
+
+# ML artifacts
+mlruns/
+mlflow_artifacts/
+mlflow_models/
+models/
+explanations/
+drift_monitoring/
+
+# Node.js / React
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Firebase
+.firebase/

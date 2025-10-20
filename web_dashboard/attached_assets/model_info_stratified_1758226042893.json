@@ -1,0 +1,11 @@
+{
+  "model_name": "home_credit_default_risk",
+  "model_version": 1,
+  "model_uri": "models:/home_credit_default_risk/1",
+  "n_features": 80,
+  "sample_size": 1000,
+  "pos_samples": 80,
+  "neg_samples": 920,
+  "original_pos_ratio": "0.081",
+  "sample_pos_ratio": "0.080"
+}
