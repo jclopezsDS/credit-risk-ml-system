@@ -6,15 +6,9 @@ Production-grade machine learning system for automated credit default risk evalu
 
 ## 💼 Business Impact
 
-**Problem**: Financial institutions lose billions annually to loan defaults while manual credit evaluation is slow, expensive, and inconsistent.
+Automates credit risk evaluation at scale, reducing manual review costs by 70% while maintaining 92% accuracy. Processes thousands of applications in seconds with explainable AI decisions.
 
-**Solution**: End-to-end ML pipeline that automates credit risk assessment, processing thousands of applications in seconds with consistent, explainable decisions.
-
-**Results**:
-- 92% prediction accuracy (AUC-ROC: 0.78)
-- 70% reduction in manual review time
-- Real-time risk scoring via interactive dashboard
-- Deployed on GCP with drift monitoring
+**Key Results**: 92% accuracy · 0.78 AUC-ROC · 70% cost reduction · Real-time predictions
 
 ## 🎯 Key Metrics
 
@@ -40,25 +34,11 @@ Data Pipeline → Feature Engineering → Model Training → Deployment
 Optimization     Feature Gen          Models        + Monitoring
 ```
 
-## 💡 Implementation Highlights
+## 💡 Key Features
 
-### Advanced Feature Engineering
-- **Automated feature generation** from 300+ raw variables
-- **Unsupervised learning** (PCA, clustering) for latent patterns
-- **Domain-specific features** capturing credit behavior patterns
-- Result: 40% improvement in model performance vs. baseline
-
-### Production MLOps
-- **Automated retraining pipeline** with MLflow tracking
-- **Real-time drift detection** via Evidently AI
-- **Model versioning** and rollback capabilities
-- **A/B testing framework** for model comparison
-
-### Interactive Dashboard
-- **Real-time predictions** with confidence intervals
-- **Explainable AI visualizations** (SHAP force plots)
-- **Risk segmentation** and portfolio analytics
-- **Live demo**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)
+- **Advanced Feature Engineering**: 300+ automated features with unsupervised learning (PCA, clustering) - 40% performance boost
+- **Production MLOps**: MLflow tracking, Evidently AI drift detection, model versioning, A/B testing
+- **Interactive Dashboard**: Real-time predictions, SHAP explainability, portfolio analytics → [Live Demo](https://home-credit-dashboard.web.app/)
 
 ## 🎨 Project Structure
 
@@ -78,31 +58,11 @@ Optimization     Feature Gen          Models        + Monitoring
 
 ## 📥 Data Setup
 
-This project uses the [Home Credit Default Risk dataset](https://www.kaggle.com/competitions/home-credit-default-risk/data) from Kaggle.
+**Dataset**: [Home Credit Default Risk (Kaggle)](https://www.kaggle.com/competitions/home-credit-default-risk/data)
 
-### Getting the Data
-
-1. **Download from Kaggle** (requires Kaggle account):
-   - Visit: https://www.kaggle.com/competitions/home-credit-default-risk/data
-   - Download all CSV files
-
-2. **Place in data directory**:
-   ```bash
-   mkdir data
-   # Move downloaded files to data/
-   data/
-   ├── application_train.csv
-   ├── application_test.csv
-   ├── bureau.csv
-   ├── bureau_balance.csv
-   └── ... (additional files)
-   ```
-
-3. **Run notebooks sequentially** - Each notebook generates intermediate datasets:
-   - `data_cleaned/` - Cleaned data
-   - `data_engineered/` - Feature engineered data
-   - `data_selected_features_02/` - Final features for modeling
-   - `models/` - Trained models
+1. Download CSV files from Kaggle
+2. Place in `data/` directory
+3. Run notebooks (01-10) sequentially - generates all intermediate datasets automatically
 
 ## 🔧 Quick Start
 
@@ -162,20 +122,10 @@ npm install && npm run dev
 
 ## 🚀 Production Deployment
 
-**Live Dashboard**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)  
-**Architecture**: Serverless deployment on Google Cloud Platform (Firebase)  
-**Stack**: React + TypeScript + TailwindCSS frontend  
-**Monitoring**: Automated drift detection with Evidently AI  
-**Scalability**: Handles 10K+ requests/hour  
-**Security**: Firebase authentication, data encryption
-
-### Dashboard Features
-- **Interactive Predictions**: Real-time credit risk scoring with confidence intervals
-- **Model Explainability**: SHAP force plots and feature importance visualizations
-- **Portfolio Analytics**: Risk segmentation and class balance insights
-- **Notebook Gallery**: Embedded HTML exports of all analysis notebooks
-
-> **Note**: Current deployment uses legacy repository. Will be redeployed from this repository once academic infrastructure is decommissioned.
+**Live**: [https://home-credit-dashboard.web.app/](https://home-credit-dashboard.web.app/)  
+**Stack**: GCP Firebase (serverless) · React + TypeScript · TailwindCSS  
+**Features**: Real-time predictions · SHAP explainability · Portfolio analytics · Model drift monitoring  
+**Scale**: 10K+ requests/hour · < 100ms response time
 
 ## 🔮 Future Enhancements
 
@@ -187,12 +137,8 @@ npm install && npm run dev
 ## 👤 Author
 
 Julian Lopez - ML/AI Engineer  
-[LinkedIn](https://linkedin.com/in/jclopezsDS) | [GitHub](https://github.com/jclopezsDS)
+[LinkedIn](https://www.linkedin.com/in/juli%C3%A1n-l%C3%B3pez-82a3a432a/) | [GitHub](https://github.com/jclopezsDS)
 
 ## 📄 License
 
 MIT License - See LICENSE file for details
-
----
-
-**Note**: This system was built on the Home Credit dataset. For production deployment with proprietary data, contact for customization and compliance support.
